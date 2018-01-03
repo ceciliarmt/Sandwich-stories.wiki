@@ -1,7 +1,9 @@
 **Como** consumidor
 **Quiero** pedir un sandwich
-**de tal forma** queme digan cuándo y a qué tienda recogerlo
+**de tal forma** que me digan cuándo y a qué tienda recogerlo
 
 Criterios de Aceptación:
+- Enviar ubicación
+- Saber si la tienda ofrece repartidor o tengo que recogerla
 - Timer
--Mapa google maps
+- Mapa google maps
