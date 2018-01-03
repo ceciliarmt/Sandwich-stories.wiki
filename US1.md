@@ -5,6 +5,6 @@
 Criterios de Aceptación:
 -Conocer cuáles son los especiales
 - Enviar ubicación
-- Saber si la tienda ofrece repartidor o tengo que recogerla
+
 - Timer
 - Mapa google maps
