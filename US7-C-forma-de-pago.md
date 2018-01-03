@@ -1,6 +1,6 @@
 **Como** consumidor
-**quiero** decidir como pagar mi orden
-**para** hacerlo online o en efectivo**
+**Quiero** decidir como pagar mi orden
+**Para** hacerlo online o en efectivo
 
 Criterios de aceptación:
 
