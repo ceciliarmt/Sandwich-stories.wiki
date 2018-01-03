@@ -1,14 +1,14 @@
 Welcome to the Sandwich-stories wiki!
 
-**Consumidor
+**Consumidor**
 -Solicita un sandwich
 -Paga sandwich
 
-**Vendedor
+**Vendedor**
 -Recibe orden 
 -Procesa orden 
 
-**Repartidor
+**Repartidor**
 -Recibe destino 
 -Recibe ticket de compra
 -Cobra pedido en efectivo
